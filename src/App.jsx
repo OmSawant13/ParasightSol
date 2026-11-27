@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import QuoteModal from './components/QuoteModal';
@@ -32,7 +32,7 @@ export default function App() {
   }, []);
 
   return (
-    <BrowserRouter>
+    <HashRouter>
       <ScrollToTop />
       <div className="min-h-screen bg-offwhite text-graphite flex flex-col selection:bg-emerald-600 selection:text-white font-sans antialiased">
         <Navbar 
@@ -65,6 +65,6 @@ export default function App() {
           onOpenQuote={() => setIsQuoteOpen(true)}
         />
       </div>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
